@@ -1,4 +1,4 @@
-# 
+# Ultime bitmex trading bot modules complémentaires for Mac OS | Premium bitmex trading bot modules complémentaires for PC Windows. Featuring pools de liquidité DEX and stratégie de retour à la moyenne — optimized for maximum performance.
 
 
 
